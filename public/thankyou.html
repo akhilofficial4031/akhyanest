@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Thank You - Akhya Nest</title>
+  </head>
+  <body class="bg-sky-50 text-gray-800 font-sans flex flex-col min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <nav
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <a href="index.html" class="text-2xl font-bold text-gray-900"
+          >Akhya Nest</a
+        >
+        <div class="hidden md:flex space-x-8">
+          <a
+            href="index.html#home"
+            class="text-gray-600 hover:text-blue-600 transition duration-300"
+            >Home</a
+          >
+          <a
+            href="index.html#about"
+            class="text-gray-600 hover:text-blue-600 transition duration-300"
+            >About</a
+          >
+          <a
+            href="index.html#services"
+            class="text-gray-600 hover:text-blue-600 transition duration-300"
+            >Services</a
+          >
+          <a
+            href="index.html#vision-mission"
+            class="text-gray-600 hover:text-blue-600 transition duration-300"
+            >Vision</a
+          >
+          <a
+            href="index.html#gallery"
+            class="text-gray-600 hover:text-blue-600 transition duration-300"
+            >Gallery</a
+          >
+          <a
+            href="index.html#testimonials"
+            class="text-gray-600 hover:text-blue-600 transition duration-300"
+            >Testimonials</a
+          >
+          <a
+            href="index.html#contact"
+            class="text-gray-600 hover:text-blue-600 transition duration-300"
+            >Contact</a
+          >
+        </div>
+        <button id="mobile-menu-button" class="md:hidden">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"
+            />
+          </svg>
+        </button>
+      </nav>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
+        <a
+          href="index.html#home"
+          class="block text-gray-600 hover:text-blue-600 transition duration-300"
+          >Home</a
+        >
+        <a
+          href="index.html#about"
+          class="block text-gray-600 hover:text-blue-600 transition duration-300"
+          >About</a
+        >
+        <a
+          href="index.html#services"
+          class="block text-gray-600 hover:text-blue-600 transition duration-300"
+          >Services</a
+        >
+        <a
+          href="index.html#vision-mission"
+          class="block text-gray-600 hover:text-blue-600 transition duration-300"
+          >Vision</a
+        >
+        <a
+          href="index.html#gallery"
+          class="block text-gray-600 hover:text-blue-600 transition duration-300"
+          >Gallery</a
+        >
+        <a
+          href="index.html#testimonials"
+          class="block text-gray-600 hover:text-blue-600 transition duration-300"
+          >Testimonials</a
+        >
+        <a
+          href="index.html#contact"
+          class="block text-gray-600 hover:text-blue-600 transition duration-300"
+          >Contact</a
+        >
+      </div>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center">
+      <div
+        class="text-center bg-white p-12 rounded-lg shadow-xl max-w-lg mx-auto"
+      >
+        <div
+          class="bg-blue-100 text-blue-600 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-12 w-12"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M5 13l4 4L19 7"
+            />
+          </svg>
+        </div>
+        <h1 class="text-4xl font-bold text-gray-900 mb-4">Thank You!</h1>
+        <p class="text-lg text-gray-700 mb-8">
+          Your message has been received. We will get back to you shortly.
+        </p>
+        <a
+          href="index.html"
+          class="bg-blue-500 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-600 transition duration-300"
+          >Go Back to Home</a
+        >
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+      <div class="container mx-auto px-6 text-center">
+        <p>&copy; 2025 Akhya Nest. All Rights Reserved.</p>
+        <div class="flex justify-center space-x-4 mt-4">
+          <a href="#" class="hover:text-blue-400">Facebook</a>
+          <a href="#" class="hover:text-blue-400">Twitter</a>
+          <a href="#" class="hover:text-blue-400">Instagram</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuButton.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Close mobile menu when a link is clicked
+      const mobileMenuLinks = mobileMenu.getElementsByTagName("a");
+      for (let link of mobileMenuLinks) {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      }
+    </script>
+  </body>
+</html>
